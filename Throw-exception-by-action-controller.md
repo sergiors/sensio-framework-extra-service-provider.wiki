@@ -12,6 +12,7 @@ class ExceptionHandlerServiceProvider implements ServiceProviderInterface
 {
     public function register(Application $app)
     {
+        // BC with Symfony < 2.8
         $app->error(function(\Exception $e) use ($app) {
             $handler = new ExceptionHandler($app['debug']);
             return $handler->createResponse($e);
