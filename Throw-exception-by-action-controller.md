@@ -1,4 +1,5 @@
-
+If you have problem with exception throws at action controller, you can solve that with below code.  
+Commonly this occurs when you use `@Template` annotation at controller.
 
 ```php
 <?php
